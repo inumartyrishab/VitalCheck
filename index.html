@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VitalCheck Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>VitalCheck</h1>
+        <p>Patient Health Data Dashboard</p>
+
+        <h2>Enter Patient Information</h2>
+
+        <form id="patientForm">
+
+            <label>Name:</label>
+            <input type="text" id="name" required>
+
+            <label>Heart Rate (bpm):</label>
+            <input type="number" id="heartRate" required>
+
+            <label>Systolic Blood Pressure (mmHg):</label>
+            <input type="number" id="bloodPressure" required>
+
+            <label>Temperature (°F):</label>
+            <input type="number" step="0.1" id="temperature" required>
+
+            <label>Oxygen Level (%):</label>
+            <input type="number" id="oxygen" required>
+
+            <label>Pain Level (1–10):</label>
+            <input type="number" id="pain" min="1" max="10" required>
+
+            <button type="button" onclick="analyzePatient()">Analyze</button>
+
+        </form>
+
+        <h2>Risk Result</h2>
+        <p id="result">No data yet</p>
+
+        <h2>Patient Records</h2>
+
+        <table id="patientTable">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Heart Rate</th>
+                    <th>BP</th>
+                    <th>Temp</th>
+                    <th>Oxygen</th>
+                    <th>Pain</th>
+                    <th>Risk</th>
+                </tr>
+            </thead>
+            <tbody>
+            </tbody>
+        </table>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
